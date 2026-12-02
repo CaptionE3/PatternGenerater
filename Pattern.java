@@ -32,7 +32,7 @@ public class Pattern{
         System.out.println();
     }
     }
-     //precondition i=rows 
+      //precondition rows>=1
      //postcondition creates a pattern with odd numbers being printed equal to that number of times in each row. 
      // Decreases by two after each row until you reach the last row of 1.
 
