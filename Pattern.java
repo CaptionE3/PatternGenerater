@@ -52,7 +52,7 @@ public class Pattern{
         if(maxE %2 ==0){
             output="o";
        }
-       //precondition i=1  maxE is greater or equal to i
+       //precondition rows>=1  maxE is greater or equal to rows
        //postcondition number of characters in each row decreace each time
          for ( int i=1; i<=maxE; i++){
         for(int j=1; j<=i; j++){
@@ -83,7 +83,7 @@ public class Pattern{
     }
 
     }
-// precondition i=rows  i is greate ror equal to 1
+// precondition   rows is greate ror equal to 1
 //postcondition prints 1st character 9 ties than as the character 
 // being printed increace the number of times its printed decreaces by 2.
     public static void pyramid(int rows){
